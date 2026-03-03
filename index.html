@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI MOOD EXPLORER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">AI MOOD EXPLORER</div>
+</nav>
+
+<button id="chat-toggle" onclick="toggleChat()">💬</button>
+
+<div id="chat-window" class="hidden">
+    <div class="chat-header">Mood Assistant</div>
+    <div id="chat-content"></div>
+    <div class="chat-input-area">
+        <input type="text" id="user-input" placeholder="Typ 'calm', 'boss' of 'romantic'...">
+        <button onclick="sendMessage()" id="send-btn">Stuur</button>
+    </div>
+</div>
+
+<main class="scroll-container">
+    <section class="outfit-section calm" id="calm">
+        <div class="content">
+            <div class="image-wrapper">
+                <img src="img/sweater.png" alt="Calm Sweater" class="floating">
+            </div>
+            <div class="text-info">
+                <span class="tag">CALM</span>
+                <h2>Soft Beige Aesthetic</h2>
+                <p>Oversized knits & neutral tones for a peaceful mindset.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="outfit-section boss" id="boss">
+        <div class="content">
+            <div class="image-wrapper">
+                <img src="img/blazer.png" alt="Boss Blazer" class="floating">
+            </div>
+            <div class="text-info">
+                <span class="tag">BOSS</span>
+                <h2>Structured Power</h2>
+                <p>Sharp edges and luxury fabrics to dominate the day.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="outfit-section romantic" id="romantic">
+        <div class="content">
+            <div class="image-wrapper">
+                <img src="img/dress.png" alt="Romantic Dress" class="floating">
+            </div>
+            <div class="text-info">
+                <span class="tag">ROMANTIC</span>
+                <h2>Elegant Flow</h2>
+                <p>Pastel pinks and soft folds for a dreamy atmosphere.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="api.js"></script>
+</body>
+</html>
